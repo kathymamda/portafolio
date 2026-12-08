@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Catherine Alvarez Aguilar</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Encabezado Institucional y Personal -->
+    <header class="institutional-header">
+        <div class="container header-top">
+            <div class="inst-brand">
+                <span class="inst-badge">Portafolio Académico & Profesional</span>
+                <p class="inst-name">Facultad de Ingeniería y Tecnologías de la Información</p>
+            </div>
+            <div class="personal-quick-contact">
+                <span>📧 kathyalvararez@gmail.com</span>
+                <span>📱 +52 667 196 2131</span>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <button type="button" class="logo-btn" data-destino="index.html">Catherine <span>Alvarez</span></button>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><button type="button" class="nav-btn-item" data-destino="index.html">Inicio</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="sobre-mi.html">Sobre Mí</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="habilidades.html">Habilidades</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="formacion.html">Formación</button></li>
+                    <li><button type="button" class="nav-btn-item active" data-destino="proyectos.html">Proyectos</button></li>
+                    <li><button type="button" class="nav-btn-item btn-nav" data-destino="contacto.html">Contacto</button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <div class="container">
+            <div class="breadcrumb">
+                <button type="button" class="crumb-btn" data-destino="index.html">Inicio</button> / <span>Proyectos</span>
+            </div>
+            <h1>Proyectos Destacados</h1>
+            <p>Trabajos realizados en desarrollo web, programación básica y documentación bilingüe</p>
+        </div>
+    </div>
+
+    <section class="section projects-section">
+        <div class="container">
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-img">
+                        <img src="img/proyectos/inventario.png" alt="Proyecto Web Personal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-fallback small">
+                            <span>🖼️</span>
+                            <small>img/proyectos/proyecto1.jpg</small>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>1. Sistema de Inventario Institucional – CBTis 157</h3>
+                        <p>Desarrollo de un sistema web para la gestión y administración del inventario institucional del CBTis 157. La plataforma permite organizar, registrar y consultar productos, así como llevar un control de existencias y movimientos, facilitando la administración de los recursos mediante una interfaz digital.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm btn-detalle" data-titulo="Sitio Web Institucional y Personal" data-detalle="Proyecto desarrollado con estructura multipágina, paleta de colores rosas y cafés pasteles, e interactividad mediante eventos de JavaScript.">Ver detalles</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-img">
+                        <img src="img/proyectos/fashion.png" alt="Calculadora Lógica" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-fallback small">
+                            <span>🖼️</span>
+                            <small>img/proyectos/proyecto2.jpg</small>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>2. IA Estilista – Armario Digital</h3>
+                        <p>Diseño de una plataforma digital orientada a la organización inteligente del guardarropa. El proyecto propone integrar herramientas de inteligencia artificial para analizar prendas, gestionar un catálogo de ropa y ofrecer recomendaciones de combinaciones y estilos personalizados, optimizando la planificación de atuendos.</p>
+                        <div class="project-tags">
+                            <span>Desarrollo web</span>
+                            <span>inteligencia artificial.</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm btn-detalle" data-titulo="Ejercicios de Lógica y Algoritmos" data-detalle="Prácticas enfocadas en condicionales, ciclos, funciones básicas y manejo de estructuras de datos iniciales.">Ver detalles</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-img">
+                        <img src="img/proyectos/naturaleza.png" alt="Glosario Bilingüe" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-fallback small">
+                            <span>🖼️</span>
+                            <small>img/proyectos/proyecto3.jpg</small>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>3. Naturaleza de Colima – Sitio Web Informativo</h3>
+                        <p>Desarrollo de un sitio web dedicado a destacar la riqueza natural del estado de Colima. Su propósito es presentar información sobre sus paisajes, ecosistemas y atractivos naturales mediante una interfaz visual e informativa que promueve el conocimiento y la valoración del patrimonio natural de la región.</p>
+                        <div class="project-tags">
+                            <span>Desarrollo web</span>
+                            <span>HTML5</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm btn-detalle" data-titulo="Guía Bilingüe de Términos Tech" data-detalle="Compilación bilingüe diseñada para facilitar la lectura de documentación técnica y tutoriales de software en inglés.">Ver detalles</button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Ventana Modal controlada por JS -->
+            <div class="modal-overlay" id="projectModal">
+                <div class="modal-box">
+                    <h3 id="modalTitle">Título del Proyecto</h3>
+                    <p id="modalDesc">Descripción detallada del proyecto.</p>
+                    <button type="button" class="btn btn-primary" id="closeModal">Cerrar</button>
+                </div>
+            </div>
+
+            <div class="page-navigation">
+                <button type="button" class="btn btn-outline" data-destino="formacion.html">← Anterior: Formación</button>
+                <button type="button" class="btn btn-outline" data-destino="index.html">🏠 Ir al Inicio</button>
+                <button type="button" class="btn btn-primary" data-destino="contacto.html">Siguiente: Contacto →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-name">Catherine Alvarez Aguilar</p>
+            <p class="footer-details">kathyalvararez@gmail.com | Tel: 667 196 2131</p>
+            <div class="footer-links">
+                <button type="button" class="footer-nav-btn" data-destino="index.html">Inicio</button> •
+                <button type="button" class="footer-nav-btn" data-destino="sobre-mi.html">Sobre Mí</button> •
+                <button type="button" class="footer-nav-btn" data-destino="habilidades.html">Habilidades</button> •
+                <button type="button" class="footer-nav-btn" data-destino="formacion.html">Formación</button> •
+                <button type="button" class="footer-nav-btn" data-destino="proyectos.html">Proyectos</button> •
+                <button type="button" class="footer-nav-btn" data-destino="contacto.html">Contacto</button>
+            </div>
+            <button type="button" id="btnSubirArriba" class="btn-top">↑ Volver arriba</button>
+            <p class="footer-copy">&copy; 2026 Todos los derechos reservados. Portafolio Institucional y Personal.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

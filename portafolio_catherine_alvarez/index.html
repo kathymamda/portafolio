@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Catherine Alvarez Aguilar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Encabezado Institucional y Personal -->
+    <header class="institutional-header">
+        <div class="container header-top">
+            <div class="inst-brand">
+                <span class="inst-badge">Portafolio Académico & Profesional</span>
+                <p class="inst-name">Facultad de Ingeniería y Tecnologías de la Información</p>
+            </div>
+            <div class="personal-quick-contact">
+                <span>📧 kathyalvararez@gmail.com</span>
+                <span>📱 +52 667 196 2131</span>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <button type="button" class="logo-btn" data-destino="index.html">Catherine <span>Alvarez</span></button>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><button type="button" class="nav-btn-item active" data-destino="index.html">Inicio</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="sobre-mi.html">Sobre Mí</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="habilidades.html">Habilidades</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="formacion.html">Formación</button></li>
+                    <li><button type="button" class="nav-btn-item" data-destino="proyectos.html">Proyectos</button></li>
+                    <li><button type="button" class="nav-btn-item btn-nav" data-destino="contacto.html">Contacto</button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero / Presentación Principal -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="subtitle">Bienvenidos a mi espacio digital</p>
+                <h1>Catherine Alvarez Aguilar</h1>
+                <h2>Estudiante & Desarrolladora Junior en Formación</h2>
+                <p class="hero-desc">
+                    Apasionada por la tecnología, el aprendizaje continuo y la creación de soluciones digitales ordenadas y funcionales. Combino conocimientos fundamentales de programación con comunicación efectiva en español e inglés.
+                </p>
+                <div class="hero-buttons">
+                    <button type="button" class="btn btn-primary" data-destino="sobre-mi.html">Conocer más sobre mí</button>
+                    <button type="button" class="btn btn-outline" data-destino="proyectos.html">Ver mis proyectos</button>
+                </div>
+            </div>
+            <div class="hero-image-box">
+                <div class="image-placeholder">
+                    <img src="img/perfil/perfil.jpg.jpeg" alt="Catherine Alvarez Aguilar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="placeholder-fallback">
+                        <span>📷</span>
+                        <p>Espacio para foto de perfil</p>
+                        <small>Guardar en: <code>img/perfil/foto-perfil.jpg</code></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accesos Rápidos con botones controlados por JS -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Explora el Portafolio</span>
+                <h2>Secciones Principales</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="nav-cards-grid">
+                <div class="nav-card">
+                    <div class="nav-card-icon">👩‍💻</div>
+                    <h3>Sobre Mí</h3>
+                    <p>Conoce mi perfil profesional, misión, visión y valores personales.</p>
+                    <button type="button" class="btn btn-primary btn-sm" data-destino="sobre-mi.html">Ir a Sobre Mí →</button>
+                </div>
+
+                <div class="nav-card">
+                    <div class="nav-card-icon">💻</div>
+                    <h3>Habilidades</h3>
+                    <p>Explora mis conocimientos en programación básica, dominio del inglés y competencias.</p>
+                    <button type="button" class="btn btn-primary btn-sm" data-destino="habilidades.html">Ir a Habilidades →</button>
+                </div>
+
+                <div class="nav-card">
+                    <div class="nav-card-icon">🎓</div>
+                    <h3>Formación</h3>
+                    <p>Revisa mi trayectoria académica, cursos y preparación continua.</p>
+                    <button type="button" class="btn btn-primary btn-sm" data-destino="formacion.html">Ir a Formación →</button>
+                </div>
+
+                <div class="nav-card">
+                    <div class="nav-card-icon">📂</div>
+                    <h3>Proyectos</h3>
+                    <p>Descubre los trabajos prácticos y desarrollos realizados hasta ahora.</p>
+                    <button type="button" class="btn btn-primary btn-sm" data-destino="proyectos.html">Ir a Proyectos →</button>
+                </div>
+
+                <div class="nav-card">
+                    <div class="nav-card-icon">✉️</div>
+                    <h3>Contacto</h3>
+                    <p>Ponte en contacto directo conmigo por correo o teléfono.</p>
+                    <button type="button" class="btn btn-primary btn-sm" data-destino="contacto.html">Ir a Contacto →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-name">Catherine Alvarez Aguilar</p>
+            <p class="footer-details">kathyalvararez@gmail.com | Tel: 667 196 2131</p>
+            <div class="footer-links">
+                <button type="button" class="footer-nav-btn" data-destino="index.html">Inicio</button> •
+                <button type="button" class="footer-nav-btn" data-destino="sobre-mi.html">Sobre Mí</button> •
+                <button type="button" class="footer-nav-btn" data-destino="habilidades.html">Habilidades</button> •
+                <button type="button" class="footer-nav-btn" data-destino="formacion.html">Formación</button> •
+                <button type="button" class="footer-nav-btn" data-destino="proyectos.html">Proyectos</button> •
+                <button type="button" class="footer-nav-btn" data-destino="contacto.html">Contacto</button>
+            </div>
+            <button type="button" id="btnSubirArriba" class="btn-top">↑ Volver arriba</button>
+            <p class="footer-copy">&copy; 2026 Todos los derechos reservados. Portafolio Institucional y Personal.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
